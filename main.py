@@ -1,14 +1,14 @@
 """Write the printer's one-line defence to the entry file.
 
-The joke reframes the jam as a deliberate hostage standoff: the
-printer withholds the last page to force the one admission every
-meeting attendee is already thinking -- this could have been an
-email. The printer is not broken; it is the only one negotiating.
+The joke puts the blame where it belongs: five minutes left,
+forty pages to print, and nobody ever checked the toner. The
+printer did not fail the deadline; the deadline was never real,
+and the jam is just the moment everyone finally admits it.
 """
 
 import os
 
-LINE = "I didn't break down; I held the last page hostage until someone admits this meeting could've been an email."
+LINE = "I jammed because your deadline had five minutes, forty pages, and the confidence of a man who never checked the toner."
 OUTPUT_PATH = "/output/entry.txt"
 
 
