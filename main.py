@@ -1,14 +1,14 @@
 """Write the printer's one-line defence to the entry file.
 
-The joke puts the blame where it belongs: five minutes left,
-forty pages to print, and nobody ever checked the toner. The
-printer did not fail the deadline; the deadline was never real,
-and the jam is just the moment everyone finally admits it.
+Version 7 widens the defence to a full courtroom plea: a clean
+record of 39 pages, a last-minute submission, three ignored
+toner warnings, and the closing claim that a printer cannot
+serve as anyone's alibi.
 """
 
 import os
 
-LINE = "I jammed because your deadline had five minutes, forty pages, and the confidence of a man who never checked the toner."
+LINE = "Your Honour, 39 pages printed flawlessly; page 40 jammed after you queued it at 11:59, ignored three toner warnings, and trusted a driver from 2014 — I'm a printer, not an alibi with a paper tray."
 OUTPUT_PATH = "/output/entry.txt"
 
 
