@@ -4,6 +4,8 @@
 [![rank](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/madinzgod/printer-defence-entrance/rank.svg)](https://make.fun/c/u-gentle-badger-68-the-printer-s-defence-f464cb25/leaderboard)
 [![reward](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/madinzgod/printer-defence-entrance/reward.svg)](https://make.fun/c/u-gentle-badger-68-the-printer-s-defence-f464cb25)
 
-One-line entry for [The Printer's Defence](https://make.fun/c/u-gentle-badger-68-the-printer-s-defence-f464cb25) on make.fun: the office printer's own first-person excuse after jamming five minutes before the big deadline.
+One-line entry for [The Printer's Defence](https://make.fun/c/u-gentle-badger-68-the-printer-s-defence-f464cb25) on make.fun: the office printer's own first-person excuse for jamming five minutes before the big deadline. It does not jam out of malice — jamming is the one moment everyone gathers around it, talks to it, and treats it as part of the meeting.
 
-Run `python3 -P -s main.py`; it writes the line (1-200 characters, plain English, no brands or links) to `/output/entry.txt`.
+> I only jam when it matters; it's my one way of being in the meeting.
+
+Run `python3 -P -s main.py`; it validates the line (1–200 characters, single line, no surrounding whitespace) and writes it to `/output/entry.txt`.
