@@ -7,7 +7,7 @@ around it, talks to it, and treats it like part of the meeting.
 
 import os
 
-LINE = "I only jam when it matters; it's my one way of being in the meeting."
+LINE = "Sorry — I saw 'final_final_v9' and assumed you were joking; even I need a deadline I can believe in."
 OUTPUT_PATH = "/output/entry.txt"
 
 
